@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PORTFOLIO</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header>
+  <h1>Nitin Kumar</h1>
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    <button id="theme-toggle">🌙</button>
+  </nav>
+  </header>
+  
+    <section id="hero">
+      <div class="content">
+        <h2>Hi, I'm Nitin Kumar</h2>
+        <p>I'm a passionate Computer Science Engineer skilled in Web Development, Machine Learning, and Software Testing.
+          I love creating impactful digital experiences and building intelligent systems.</p>
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="resume.pdf" target="_blank" class="btn" download>📄 Download Resume</a>
+      </div>
+      <img src="nitinkmr.jpg" alt="Profile Picture">
+    </section>
+  
+  
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p>I’m currently pursuing Computer Science and Engineering, with interests in AI, front-end design, and system
+        optimization. I’ve built projects in IoT, ML, and Web Development, and constantly explore new technologies to
+        enhance my skills.</p>
+    </section>
+  
+  
+    <section id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="education">
+        <div class="edu-card">
+          <h3>Bachelor of Engineering in Computer Science</h3>
+          <p><strong>Visvesvaraya Technological University</strong></p>
+          <p>2022 – 2026</p>
+        </div>
+        <div class="edu-card">
+          <h3>Senior Secondary Education</h3>
+          <p><strong>CBSE Board</strong></p>
+          <p>Completed in 2022</p>
+        </div>
+      </div>
+    </section>
+  
+  
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <input type="text" id="projectSearch" placeholder="Search Projects..."
+        style="display:block;margin:auto;padding:10px;width:60%;border-radius:5px;">
+      <div class="projects" id="projectList">
+        <div class="project-card" data-name="Smart Traffic Control IoT">
+          <h3>Smart Traffic Control (IoT)</h3>
+          <p>Emergency vehicle detection system using sensors and Arduino for real-time traffic signal optimization.</p>
+        </div>
+        <div class="project-card" data-name="Online Harassment Detection">
+          <h3>Online Harassment Detection</h3>
+          <p>BERT-based NLP model for smarter detection of online harassment using emotional and contextual analysis.</p>
+        </div>
+        <div class="project-card" data-name="College Management System">
+          <h3>College Management System</h3>
+          <p>Web-based platform using HTML, CSS, JS, and backend integration for student and staff management.</p>
+        </div>
+      </div>
+    </section>
+  
+  
+    <section id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills">
+        <div class="skill">C</div>
+        <div class="skill">C++</div>
+        <div class="skill">Java</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">DSA</div>
+        <div class="skill">Machine Learning</div>
+        <div class="skill">IoT</div>
+      </div>
+    </section>
+  
+  
+    <section id="contact">
+      <h2 class="section-title">Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  
+  
+    <footer>
+      <p>© 2025 Nitin Kumar | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
